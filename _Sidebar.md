@@ -21,6 +21,8 @@
 
 * [Day1](https://github.com/round26/round26/wiki/Week2-Day1)
 * [Day2](https://github.com/round26/round26/wiki/Week2-Day2)
+* [Day3](https://github.com/round26/round26/wiki/Week2-Day3)
+
 
 </p>
 </details>
