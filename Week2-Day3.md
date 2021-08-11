@@ -36,7 +36,8 @@ Peer Session - Week2_Day3
 ## Week2 day3 학습 진행도
 
 ### 고재욱_T2006
-
+- DL Basic 4~6강
+- 필수과제 CNN
 ### 김다인_T2020
 - DL Basic 4~6강
 - 필수과제 CNN
