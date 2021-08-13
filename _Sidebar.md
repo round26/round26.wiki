@@ -29,4 +29,4 @@
 
 ### 팀 회고
 
-* [Week2]()
+* [Week2](https://github.com/round26/round26/wiki/Week2-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
