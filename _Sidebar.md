@@ -25,7 +25,6 @@
 * [Day4](https://github.com/round26/round26/wiki/Week2-Day4)
 * [Day5](https://github.com/round26/round26/wiki/Week2_Day5)
 
-
 </p>
 </details>
 
@@ -36,7 +35,7 @@
 
 * [Day1](https://github.com/round26/round26/wiki/Week3_Day1)
 * [Day2](https://github.com/round26/round26/wiki/Week3_Day2)
-
+* [Day3](https://github.com/round26/round26/wiki/Week3_Day3)
 
 
 </p>
