@@ -38,6 +38,15 @@
 * [Day3](https://github.com/round26/round26/wiki/Week3_Day3)
 * [Day4](https://github.com/round26/round26/wiki/Week3_Day4)
 
+</p>
+</details>
+
+<details>
+<summary> Week3 </summary>
+<p>
+
+
+* [Day1](https://github.com/round26/round26/wiki/Week4_Day1)
 
 </p>
 </details>
