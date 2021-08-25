@@ -2,18 +2,19 @@ Peer Session - Week4_Day2
 ====
 
 ## 목차
-- [회의 일자](#-----)
-- [조 이름](#----)
-- [팀원 (전원 참석)](#----------)
-- [피어 세션 토론](#--------)
-  * [수업 발표 (이예빈 캠퍼)](#--------------)
-  * [Image Classification TO DO list](#image-classification-to-do-list)
-  * [Result](#result)
+- [회의 일자](#회의-일자)
+- [조 이름](#조-이름)
+- [팀원 (전원 참석)](#팀원-전원-참석)
+- [피어 세션 토론](#피어-세션-토론)
+	- [수업 발표 (이예빈 캠퍼)](#수업-발표-이예빈-캠퍼)
+	- [Image Classification TO DO list](#image-classification-to-do-list)
+	- [Result](#result)
+
 
 ---
 
 ## 회의 일자
-- 08월 23일
+- 08월 24일
 
 ## 조 이름
 - Round 26
