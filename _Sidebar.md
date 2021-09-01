@@ -60,6 +60,7 @@
 <p>
 
 * [Day1](https://github.com/round26/round26/wiki/Week5_Day1)
+* [Day2](https://github.com/round26/round26/wiki/Week5_Day2)
 
 </p>
 </details>
